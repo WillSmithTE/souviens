@@ -7,6 +7,7 @@ import {
   Scripts,
   ScrollRestoration,
 } from "@remix-run/react";
+import { FeedbackWidget } from "react-feedback-collector";
 
 import "./tailwind.css";
 
@@ -37,6 +38,7 @@ export function Layout({ children }: { children: React.ReactNode }) {
         {header}
         <div className="flex-1">{children}</div>
         {footer}
+        <FeedbackWidget clientId="client_8f5a69cead6e40fa" />
         <ScrollRestoration />
         <Scripts />
       </body>
